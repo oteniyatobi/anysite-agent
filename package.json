@@ -1,0 +1,17 @@
+{
+  "name": "anysite-agent",
+  "version": "0.1.0",
+  "description": "Lets any AI agent search and read almost any public website",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
